@@ -5,17 +5,17 @@
 - 总文档数: 152
 - 近7天变更: 7
 - 版本文件: /home/runner/work/AI-Model-Gateway-API/AI-Model-Gateway-API/docs/docs-versions.json
-- 最后扫描: 2026-12-14 16:59:38
+- 最后扫描: 2026-12-15 21:20:24
 
 ## 最近变更
 
+- **MODIFIED**: docs-version-report.md (1.0.215 → 1.0.216) - 2026-12-15
 - **MODIFIED**: docs-version-report.md (1.0.214 → 1.0.215) - 2026-12-14
 - **MODIFIED**: docs-version-report.md (1.0.213 → 1.0.214) - 2026-12-13
 - **MODIFIED**: docs-version-report.md (1.0.212 → 1.0.213) - 2026-12-12
 - **MODIFIED**: docs-version-report.md (1.0.211 → 1.0.212) - 2026-12-11
 - **MODIFIED**: docs-version-report.md (1.0.210 → 1.0.211) - 2026-12-10
 - **MODIFIED**: docs-version-report.md (1.0.209 → 1.0.210) - 2026-12-09
-- **MODIFIED**: docs-version-report.md (1.0.208 → 1.0.209) - 2026-12-08
 
 ## 过期文档 (30天未更新)
 
@@ -660,7 +660,7 @@
 
 ## 所有文档版本
 
-- **docs-version-report.md**: v1.0.215 - 2026-12-14 (887307d5)
+- **docs-version-report.md**: v1.0.216 - 2026-12-15 (e3cd5b86)
 - **docs/zh/reference/roadmap.md**: v1.0.8 - 2026-07-18 (7b407bcc)
 - **docs/zh/configuration/validation-rules.md**: v1.0.3 - 2026-07-18 (7b407bcc)
 - **docs/en/reference/roadmap.md**: v1.0.8 - 2026-07-18 (7b407bcc)
